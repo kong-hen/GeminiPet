@@ -1,0 +1,19 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "GeminiPet",
+  "outputfilename": "GeminiPet",
+  "frontend:install": "pnpm install",
+  "frontend:build": "pnpm build",
+  "frontend:dev:watcher": "pnpm dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "kong-hen",
+    "email": "430656781@qq.com"
+  },
+  "info": {
+    "productName": "GeminiPet · 星汐",
+    "productVersion": "0.0.1",
+    "copyright": "Copyright © 2026 GeminiPet",
+    "comments": "基于 Antigravity CLI 与 QQ 官方机器人的跨平台拟人桌面伴侣"
+  }
+}

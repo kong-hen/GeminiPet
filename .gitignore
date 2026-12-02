@@ -1,0 +1,28 @@
+# Go & Wails
+build/bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/src/wailsjs/
+frontend/package.json.md5
+
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Runtime / Secrets
+config.json
+*.local.json
+.env
+.env.*
